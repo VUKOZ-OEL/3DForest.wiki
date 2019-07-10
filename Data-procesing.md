@@ -1,4 +1,4 @@
-Here we try to describe how to proceed data to fullfillyour needs. 
+Here we try to describe how to proceed data to fullfill your needs. 
 
 # 1. Create project
 As the first step to work with 3D Forest app, you have to create project where your data will be stored. That can be done using menu `Project` and `create project`. here you can set where the directory with data and project file will be placed and what extent has your data (tranformation matrix). 
