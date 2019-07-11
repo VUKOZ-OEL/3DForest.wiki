@@ -1,4 +1,5 @@
 After installing and launching the application few steps need to be done for proper use. The following tasks are necessary: to set up working project, import data and segment data to terrain, vegetation and trees to be able to compute tree and crown parameters.
+![new project wizzard](https://raw.githubusercontent.com/janekT/3DForest-images/master/new_project.png)
 
 ## Creating new project
 For creating new project go to Project → New Project.
